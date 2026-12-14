@@ -1,0 +1,17 @@
+{
+  "name": "bananamail",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "wp-scripts build && node scripts/abspath-guard.js build",
+    "settings": "wp-scripts build js/settings-page/index.js --output-path=assets/build --output-filename=settings-screen-build.js && node scripts/abspath-guard.js assets/build",
+    "start": "wp-scripts start"
+  },
+  "dependencies": {
+    "@wordpress/blocks": "^15.3.0",
+    "@wordpress/icons": "^10.30.0"
+  },
+  "devDependencies": {
+    "@wordpress/components": "^30.3.0",
+    "@wordpress/scripts": "^30.21.0"
+  }
+}

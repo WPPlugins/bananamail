@@ -1,0 +1,57 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "bananamail/section",
+  "title": "Section",
+  "category": "bananamail",
+  "textdomain": "bananamail",
+  "icon": "align-wide",
+  "description": "Email-safe Section wrapper using <table> with inline styles. Acts as the outer container for rows and columns.",
+  "keywords": [
+    "email",
+    "section",
+    "wrapper",
+    "table"
+  ],
+  "supports": {
+    "html": false,
+    "align": false,
+    "multiple": true,
+    "inserter": true
+  },
+  "attributes": {
+    "backgroundColor": {
+      "type": "string",
+      "default": "#ffffff"
+    },
+    "backgroundImage": {
+      "type": "string",
+      "default": ""
+    },
+    "width": {
+      "type": "string",
+      "default": "100%"
+    },
+    "paddingTop": {
+      "type": "number",
+      "default": 20
+    },
+    "paddingRight": {
+      "type": "number",
+      "default": 20
+    },
+    "paddingBottom": {
+      "type": "number",
+      "default": 20
+    },
+    "paddingLeft": {
+      "type": "number",
+      "default": 20
+    },
+    "align": {
+      "type": "string",
+      "default": "center"
+    }
+  },
+  "editorScript": "file:./index.js"
+}

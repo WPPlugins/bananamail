@@ -1,0 +1,20 @@
+.wp-block-bananamail-section .block-editor-inner-blocks,
+.wp-block-bananamail-section .block-editor-inner-blocks .block-editor-block-list__layout,
+.wp-block-bananamail-row > .block-editor-inner-blocks,
+.wp-block-bananamail-row > .block-editor-inner-blocks > .block-editor-block-list__layout,
+.wp-block-bananamail-column > .block-editor-inner-blocks,
+.wp-block-bananamail-column > .block-editor-inner-blocks > .block-editor-block-list__layout {
+    display: contents !important;
+}
+
+
+
+/* Wildcard chips ({{key}}) inserted with the "Insert wildcard" toolbar button. */
+.bm-wildcard {
+    background: rgba(56, 88, 233, 0.1);
+    border-radius: 3px;
+    padding: 0 2px;
+    font-family: monospace;
+    font-size: 0.9em;
+    white-space: nowrap;
+}

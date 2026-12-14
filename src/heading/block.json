@@ -1,0 +1,81 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "bananamail/heading",
+  "title": "Heading (Email)",
+  "category": "bananamail",
+  "textdomain": "bananamail",
+  "icon": "heading",
+  "description": "Email-safe heading block with inline styles (H1\u2013H6).",
+  "supports": {
+    "html": false
+  },
+  "attributes": {
+    "content": {
+      "type": "string",
+      "source": "html",
+      "selector": "h1,h2,h3,h4,h5,h6"
+    },
+    "level": {
+      "type": "number",
+      "default": 2
+    },
+    "textAlign": {
+      "type": "string",
+      "default": "left"
+    },
+    "color": {
+      "type": "string",
+      "default": "#000000"
+    },
+    "backgroundColor": {
+      "type": "string",
+      "default": ""
+    },
+    "fontFamily": {
+      "type": "string",
+      "default": "Arial, Helvetica, sans-serif"
+    },
+    "fontSize": {
+      "type": "number",
+      "default": 24
+    },
+    "lineHeight": {
+      "type": "number",
+      "default": 1.25
+    },
+    "fontWeight": {
+      "type": "string",
+      "default": "700"
+    },
+    "fontStyle": {
+      "type": "string",
+      "default": ""
+    },
+    "textDecoration": {
+      "type": "string",
+      "default": ""
+    },
+    "letterSpacing": {
+      "type": "number",
+      "default": 0
+    },
+    "paddingTop": {
+      "type": "number",
+      "default": 0
+    },
+    "paddingRight": {
+      "type": "number",
+      "default": 0
+    },
+    "paddingBottom": {
+      "type": "number",
+      "default": 0
+    },
+    "paddingLeft": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "editorScript": "file:./index.js"
+}

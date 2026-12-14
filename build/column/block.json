@@ -1,0 +1,45 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "bananamail/column",
+  "title": "Column",
+  "category": "bananamail",
+  "textdomain": "bananamail",
+  "icon": "table-col-after",
+  "description": "Email-safe Column block. Outputs a <td> for use inside Row blocks.",
+  "supports": {
+    "html": false,
+    "inserter": true
+  },
+  "attributes": {
+    "backgroundColor": {
+      "type": "string",
+      "default": ""
+    },
+    "width": {
+      "type": "string",
+      "default": ""
+    },
+    "valign": {
+      "type": "string",
+      "default": "top"
+    },
+    "paddingTop": {
+      "type": "number",
+      "default": 0
+    },
+    "paddingRight": {
+      "type": "number",
+      "default": 0
+    },
+    "paddingBottom": {
+      "type": "number",
+      "default": 0
+    },
+    "paddingLeft": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "editorScript": "file:./index.js"
+}

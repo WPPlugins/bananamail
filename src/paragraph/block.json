@@ -1,0 +1,77 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "bananamail/paragraph",
+  "title": "Paragraph",
+  "category": "bananamail",
+  "textdomain": "bananamail",
+  "icon": "editor-paragraph",
+  "description": "Email-safe paragraph. Outputs a <p> with inline styles for email clients.",
+  "supports": {
+    "html": false
+  },
+  "attributes": {
+    "content": {
+      "type": "string",
+      "source": "html",
+      "selector": "p"
+    },
+    "textAlign": {
+      "type": "string",
+      "default": "left"
+    },
+    "color": {
+      "type": "string",
+      "default": "#222222"
+    },
+    "backgroundColor": {
+      "type": "string",
+      "default": ""
+    },
+    "fontFamily": {
+      "type": "string",
+      "default": "Arial, Helvetica, sans-serif"
+    },
+    "fontSize": {
+      "type": "number",
+      "default": 16
+    },
+    "lineHeight": {
+      "type": "number",
+      "default": 1.4
+    },
+    "fontWeight": {
+      "type": "string",
+      "default": "400"
+    },
+    "fontStyle": {
+      "type": "string",
+      "default": ""
+    },
+    "textDecoration": {
+      "type": "string",
+      "default": ""
+    },
+    "letterSpacing": {
+      "type": "number",
+      "default": 0
+    },
+    "paddingTop": {
+      "type": "number",
+      "default": 0
+    },
+    "paddingRight": {
+      "type": "number",
+      "default": 0
+    },
+    "paddingBottom": {
+      "type": "number",
+      "default": 0
+    },
+    "paddingLeft": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "editorScript": "file:./index.js"
+}

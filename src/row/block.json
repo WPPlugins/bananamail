@@ -1,0 +1,24 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "bananamail/row",
+  "title": "Row",
+  "category": "bananamail",
+  "textdomain": "bananamail",
+  "icon": "table-row-before",
+  "description": "Email-safe Row block. Outputs a <tr> with Column blocks inside.",
+  "supports": {
+    "html": false,
+    "inserter": true
+  },
+  "attributes": {
+    "backgroundColor": {
+      "type": "string",
+      "default": ""
+    },
+    "height": {
+      "type": "number"
+    }
+  },
+  "editorScript": "file:./index.js"
+}

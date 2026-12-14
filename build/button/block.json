@@ -1,0 +1,111 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "bananamail/button",
+  "title": "Email Button",
+  "category": "bananamail",
+  "textdomain": "bananamail",
+  "icon": "admin-links",
+  "description": "Email-safe button using <a> with inline styles.",
+  "attributes": {
+    "url": {
+      "type": "string",
+      "default": ""
+    },
+    "text": {
+      "type": "string"
+    },
+    "target": {
+      "type": "string",
+      "default": "_blank"
+    },
+    "rel": {
+      "type": "string",
+      "default": "noopener noreferrer"
+    },
+    "width": {
+      "type": "string",
+      "default": ""
+    },
+    "display": {
+      "type": "string",
+      "default": "inline-block"
+    },
+    "textAlign": {
+      "type": "string",
+      "default": "center"
+    },
+    "color": {
+      "type": "string",
+      "default": "#ffffff"
+    },
+    "backgroundColor": {
+      "type": "string",
+      "default": "#0073aa"
+    },
+    "fontFamily": {
+      "type": "string",
+      "default": "Arial, Helvetica, sans-serif"
+    },
+    "fontSize": {
+      "type": "number",
+      "default": 16
+    },
+    "lineHeight": {
+      "type": "number",
+      "default": 1.4
+    },
+    "fontWeight": {
+      "type": "string",
+      "default": "700"
+    },
+    "fontStyle": {
+      "type": "string",
+      "default": ""
+    },
+    "textDecoration": {
+      "type": "string",
+      "default": "none"
+    },
+    "letterSpacing": {
+      "type": "number",
+      "default": 0
+    },
+    "borderWidth": {
+      "type": "number",
+      "default": 0
+    },
+    "borderStyle": {
+      "type": "string",
+      "default": "solid"
+    },
+    "borderColor": {
+      "type": "string",
+      "default": ""
+    },
+    "borderRadius": {
+      "type": "number",
+      "default": 4
+    },
+    "paddingTop": {
+      "type": "number",
+      "default": 10
+    },
+    "paddingRight": {
+      "type": "number",
+      "default": 20
+    },
+    "paddingBottom": {
+      "type": "number",
+      "default": 10
+    },
+    "paddingLeft": {
+      "type": "number",
+      "default": 20
+    }
+  },
+  "supports": {
+    "html": false
+  },
+  "editorScript": "file:./index.js"
+}
